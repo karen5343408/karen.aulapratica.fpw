@@ -1,0 +1,113 @@
+@charset "UTF-8";
+
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    font-family: "DM Serif Text", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    margin: 0 auto;
+}
+
+header{
+    background: url(imagens/churrasco1.jpg) no-repeat center;
+    height: 600px;
+    top: 0;
+}
+
+
+ul, li {
+    width: 300px;
+    list-style-type: none;
+    margin: auto;
+    padding: 0;
+    background-color: #732A19;
+}
+
+li, a{
+    display: block;
+    color: #F2E2C4;
+    font-weight: bold;
+    padding: 8px 16px;
+    text-decoration: none;
+    text-align: center;
+}
+
+a:hover{
+    background-color: #D99748;
+    color: #732A19;    
+}
+
+.chamado{
+    float: left;
+    width: 75%;
+    padding: 20px;
+    background: #F2E2C4;
+}
+
+p{
+    font-size: 20px;
+    color: rgb(43, 41, 41);
+}
+
+.centraliza-img{
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    border-radius: 20%;
+}
+
+.aside-churrasqueiro-sozinho{
+    top: 450;
+    float: right;
+    width: 25%;
+}
+
+.fundo-marrom{
+    background-color: #732A19;
+    height: 234px;
+    clear: both;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+.servicos{
+    background-color: #8C530D;
+    border-radius: 10px;
+    width: 216px;
+    height: 60px;
+    display: inline-flex;
+    color: #F2F2F0;
+    justify-content: center;
+    
+}
+
+.centraliza-div{
+    display: block;
+    height: 500px;
+    text-align: center;
+    background-image: url(imagens/festa-500px.jpg);
+}
+
+.formulario{
+    display: flex;
+    justify-content: center;
+    background-color: #F2F2F0;
+}
+
+th{
+    text-align: left;
+}
+
+td{
+    padding: 10px;
+}
+
+footer{
+    display: flex;
+    background-color: #F2F2F0;
+    justify-content: center;
+}
